@@ -1,6 +1,6 @@
 ---
 name: bet
-version: 0.1.0
+version: 0.2.0
 description: >-
   Five questions before starting any project, with pushback, saved as a
   one-page bet in ~/bets. Use when the user runs /bet, asks whether a project
