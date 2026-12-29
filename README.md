@@ -24,6 +24,20 @@ to build and names the smallest thing that would find the answer.
 
 At most three bets stay active. A fourth asks you which one leaves.
 
+## Council mode
+
+`council <idea or project>` runs the same bet, but a council of advisors
+pushes back instead of the agent. You still answer the five questions first.
+The council then tests your answers against the same pushback reasons, checks
+the evidence you named, and recommends a path. The agent brings you the
+decisions the council left open and saves a short `Council` section in the
+bet. If a bet for the project already exists, the council works from its
+answers.
+
+Council mode needs [pi-subagents](https://github.com/nicobailon/pi-subagents)
+in Pi, which provides `/council`. Without it, the agent says so and runs the
+normal bet.
+
 ## Install
 
 With the [skills](https://github.com/vercel-labs/skills) CLI:
@@ -49,6 +63,7 @@ Restart your agent, or start a new session, to pick up the skill.
 | --- | --- | --- |
 | Claude Code | `/bet <idea or project>` | `/bet review` |
 | Pi | `/skill:bet <idea or project>` | `/skill:bet review` |
+| Pi with pi-subagents | `/skill:bet council <idea or project>` | `/skill:bet review` |
 
 The agent can also load the skill on its own when you ask whether a project
 is worth starting. It answers in your language, and `review` works in any
