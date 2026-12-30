@@ -115,6 +115,11 @@ from question 2, so the bet improves without growing in scope. Say what each
 one gains and gives up, and recommend one or the original. If none beats the
 original, say so. The person chooses before the bet is saved.
 
+Before saving a bet as `active`, check `bets/`. If three other bets are
+already active, list them and ask which one leaves. Set that one to `on hold`
+or `closed`, as the person chooses. If none leaves, save the new bet as
+`on hold`.
+
 At the end, save `bets/<year-month-day>-<slug>.md`, one page at most:
 title, status (`active`, `on hold` or `closed`), the five answers in the
 person's words, disagreements and next step. Mark each part the person
@@ -125,6 +130,3 @@ to a council if the decision is hard to undo, or do not do it. For the
 council, suggest rerunning this skill as `council <idea or project>` when the
 pi-subagents council is available, and a second opinion from another person or
 model when it is not.
-
-If three bets are already active in `bets/`, list them and ask which one
-leaves before another becomes active.
