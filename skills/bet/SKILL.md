@@ -1,6 +1,6 @@
 ---
 name: bet
-version: 0.2.0
+version: 1.0.0
 description: >-
   Five questions before starting any project, with pushback and stronger
   alternatives, saved as a one-page bet in the project's bets/ folder. Use
